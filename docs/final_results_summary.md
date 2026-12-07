@@ -89,6 +89,10 @@ size of both effects uncertain.
   repository deliverable. The current repository supplies scripts and
   linked outputs. Confirm any notebook expectation before submission.
   [Assignment instructions](homework-before-session-2.md)
+- **Potential sex-related confounding.** One of the newly
+  selected genes, TMSB4Y, is Y-linked. Because sex
+  information was unavailable in the public metadata,
+  potential sex-related confounding could not be assessed.
 
 ## Key conclusions
 
